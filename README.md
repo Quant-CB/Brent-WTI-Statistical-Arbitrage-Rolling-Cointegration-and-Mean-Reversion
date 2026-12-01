@@ -1,7 +1,7 @@
 # Brent–WTI Statistical Arbitrage: Rolling Cointegration and Mean Reversion
 
 Code for the paper *Cross-Commodity Statistical Arbitrage in Crude Oil Futures* by Cristian Buccelli.
-📄 Paper: *SSRN link coming soon*
+📄 Paper: [*Read on SSRN*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734860)
 
 ## Overview
 This is a market-neutral mean-reversion strategy on the Brent–WTI spread, using Yahoo Finance continuous futures `BZ=F` and `CL=F` from 2008 to 2026:
